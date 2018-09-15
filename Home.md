@@ -22,6 +22,6 @@
 ## Follow
 * Follow an artist.
 * Unfollow an artist.
-* Who I'm following
-* Gig feed
+* Who I'm following.
+* Gig feed.
  
